@@ -49,7 +49,7 @@
     <ErrorReport>prompt</ErrorReport>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="0Harmony, Version=2.3.6.0, Culture=neutral, PublicKeyToken=null">
+    <Reference Include="0Harmony, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null">
       <HintPath>..\Bin64\Plugins\Libraries\0Harmony.dll</HintPath>
     </Reference>
     <Reference Include="DirectShowLib, Version=2.1.0.1599, Culture=neutral, PublicKeyToken=null">
